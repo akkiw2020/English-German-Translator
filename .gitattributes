@@ -1,0 +1,2 @@
+eng_ger_translation_model/model.safetensors filter=lfs diff=lfs merge=lfs -text
+eng_ger_translation_model/content/eng_ger_translation_model/model.safetensors filter=lfs diff=lfs merge=lfs -text
