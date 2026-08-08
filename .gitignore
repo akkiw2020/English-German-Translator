@@ -1,4 +1,5 @@
 eng_ger_env/
+eng_ger_translation_model/
 eng_ger_translation_model.zip
 __pycache__/
 *.pyc
